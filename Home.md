@@ -13,9 +13,13 @@
 
 * once you clone the repo here's how you run everything (on ix.cs.uoregon.edu server)
         
-        make
-        . env/bin/ activate
-        python main.py
+        $ git clone https://github.com/musicrighter/phone_book.git
+        $ cd phone_book
+        $ make
+        $ . env/bin/ activate
+        $ python main.py
+
+* then visit ix.cs.uoregon.edu:4567
 
 - - -
 
