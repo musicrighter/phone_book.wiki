@@ -12,6 +12,7 @@
 * for the creating an address book text field, disallow submissions of empty, non-unique, very very long, etc. address book names
 
 * once you clone the repo here's how you run everything (on ix.cs.uoregon.edu server)
+        
         >>> make
         >>> . env/bin/ activate
         >>> python main.py
