@@ -16,7 +16,7 @@
         $ git clone https://github.com/musicrighter/phone_book.git
         $ cd phone_book
         $ make
-        $ . env/bin/ activate
+        $ . env/bin/activate
         $ python main.py
 
 * then visit ix.cs.uoregon.edu:4567
