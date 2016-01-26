@@ -13,9 +13,9 @@
 
 * once you clone the repo here's how you run everything (on ix.cs.uoregon.edu server)
         
-        >>> make
-        >>> . env/bin/ activate
-        >>> python main.py
+        make
+        . env/bin/ activate
+        python main.py
 
 - - -
 
